@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="naukri_automation_project.registerTest"/>
+      <class name="naukri_automation_project.jobSearch"/>
+      <class name="naukri_automation_project.loginTest"/>
+      <class name="naukri_automation_project.updateProfile"/>
+      <class name="naukri_automation_project.jobsFilter"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

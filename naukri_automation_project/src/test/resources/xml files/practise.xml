@@ -1,0 +1,7 @@
+<suite name="Task 9" parallel="classes" thread-count="5">
+	<test name="Parallel execution">
+		<packages>
+			<package name="com.project.tests" />
+		</packages>
+	</test>
+</suite>
